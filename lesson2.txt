@@ -9,3 +9,30 @@ git commint -m "message": commit code với lời nhắn
 - Working Directory (thư mục làm việc): a, b, c
 - Staging Area (Index): d
 - Repository (Git history): e, f
+
+____________
+
+1. Giải thích
+git init: khởi tạo thư mục được quản lý bởi git
+git add <file_name>: add file vào vùng staging
+git add .: đưa toàn bộ file ở vùng working directory sang staging
+git commint -m "message": tạo 1 commit với một nội dung là message
+
+2. 
+- Working Directory (thư mục làm việc): file 2, file 3
+- Staging Area (Index)
+- Repository (Git history): file 1
+
+a. Tạo 3file: file1, file2, file3
+chưa có gì xảy ra
+b. Chạy lệnh: git init
+wd
+c. Chạy lệnh: git commit-m”init project”
+chưa chạy được
+
+d. Chạy lệnh: git add file1
+staging
+e. Chạy lệnh: git commit-m”add file1”
+repository
+f. Chạy lệnh: git add file
+sai, không có gì xảy ra
