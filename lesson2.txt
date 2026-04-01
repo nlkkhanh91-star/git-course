@@ -1,0 +1,11 @@
+1. Giải thích
+git init: khởi tạo quản lý code
+git add <file_name>: add file được chọn
+git add .: add tất cả
+git commint -m "message": commit code với lời nhắn
+
+2.
+3 vùng của Git:
+- Working Directory (thư mục làm việc): a, b, c
+- Staging Area (Index): d
+- Repository (Git history): e, f
